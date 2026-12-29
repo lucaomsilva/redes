@@ -1,13 +1,13 @@
 # Compilador e flags
 CC = gcc
-CFLAGS = -Wall -I.
+CFLAGS = -Wall -Isrc
 LDFLAGS = 
 
 # Diretórios e arquivos
-RDT_SRC = rdt/rdt_3.c
-UTILS_SRC = rdt/utils.c
-SERVER_SRC = server.c
-CLIENT_SRC = client.c
+RDT_SRC = src/rdt/rdt_3.c
+UTILS_SRC = src/rdt/utils.c
+SERVER_SRC = src/server.c
+CLIENT_SRC = src/client.c
 
 # Executáveis
 SERVER = server
@@ -36,6 +36,5 @@ run-client: $(CLIENT)
 # Limpeza
 clean:
 	rm -f $(SERVER) $(CLIENT) *.o rdt/*.o log*.txt
-	> received.txt
 
 .PHONY: all clean run-server run-client
