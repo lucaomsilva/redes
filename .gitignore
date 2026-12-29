@@ -57,5 +57,5 @@ dkms.conf
 #Studies and other
 .slides
 
-client
-server
+# Build output, logs and received files
+/build/
